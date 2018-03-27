@@ -46,7 +46,7 @@ Vou ficar em SP no final de semana (período). Com X pessoas (n crianças, m adu
 ** Ser notificado quando alguma avaliação for feita para alguma de suas propriedades
 
 * Administrador
-** Cadastrar locais de interesse para serem encontrados pelo viajante
+** Cadastrar locais de interesse para serem encontrados pelo viajante (a partir de possível integração com outros sites via API Rest, etc.)
 ** Moderar os comentários realizados pelo viajante e proprietário
 
 # Jornada do Viajante
@@ -54,6 +54,7 @@ Entra no site pela primeira vez, informa local e período e recebe sugestões de
 
 # Funcionalidades
 * Viajante recebe sugestão de local de interesse a partir de local e período
-* 
+* Viajante salva seus locais de interesse em um roteiro de viagem
+* Viajante cria login para obter histórico de planejamentos
 
 
