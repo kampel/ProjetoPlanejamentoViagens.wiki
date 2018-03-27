@@ -54,7 +54,17 @@ Entra no site pela primeira vez, informa local e período e recebe sugestões de
 
 # Funcionalidades
 * Viajante recebe sugestão de local de interesse a partir de local e período
+* Viajante recebe sugestão de local de interesse a partir de outros critérios (qtde e idade dos viajantes, preço, avaliações)
+* Viajante visualiza detalhes do local de interesse (descrição, comentários, fotos, etc.)
 * Viajante salva seus locais de interesse em um roteiro de viagem
 * Viajante cria login para obter histórico de planejamentos
+* Viajante recebe email com plano de viagem fechado/pronto
+* Viajante cadastra seus documentos de viagem no plano
+* Viajante avalia os locais
+* Proprietário responde avaliação dos viajantes
+* Proprietário cadastra seu local de hospedagem
+* Proprietário é notificado quando uma nova avaliação é feita
+* Administrador cadastra local de interesse (possivelmente a partir de integração com outros sites)
+* Administrador modera comentários
 
 
