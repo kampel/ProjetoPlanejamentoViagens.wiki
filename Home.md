@@ -49,8 +49,11 @@ Vou ficar em SP no final de semana (período). Com X pessoas (n crianças, m adu
 ** Cadastrar locais de interesse para serem encontrados pelo viajante (a partir de possível integração com outros sites via API Rest, etc.)
 ** Moderar os comentários realizados pelo viajante e proprietário
 
+* Agente de Turismo
+** Fazer a jornada do viajante para seu cliente
+
 # Jornada do Viajante
-Entra no site pela primeira vez, informa local e período e recebe sugestões de locais de interesse. A partir daí ele pode querer salvar alguns locais de interesse em seu roteiro. Depois irá recuperar seu roteiro salvo para continuar o planejamento. 
+Entra no site pela primeira vez, informa destino desejado e período e recebe sugestões de locais de interesse. A partir daí ele pode querer salvar alguns locais de interesse em seu roteiro. Depois irá recuperar seu roteiro salvo para continuar o planejamento. 
 
 # Funcionalidades
 * Viajante recebe sugestão de local de interesse a partir de local e período
