@@ -56,7 +56,7 @@ Vou ficar em SP no final de semana (período). Com X pessoas (n crianças, m adu
 Entra no site pela primeira vez, informa destino desejado e período e recebe sugestões de locais de interesse. A partir daí ele pode querer salvar alguns locais de interesse em seu roteiro. Depois irá recuperar seu roteiro salvo para continuar o planejamento. 
 
 # Funcionalidades
-* Viajante recebe sugestão de local de interesse a partir de local e período
+* Viajante recebe sugestão de local de interesse a partir de termo digitado por ele
 * Viajante recebe sugestão de local de interesse a partir de outros critérios (qtde e idade dos viajantes, preço, avaliações)
 * Viajante visualiza detalhes do local de interesse (descrição, comentários, fotos, etc.)
 * Viajante salva seus locais de interesse em um roteiro de viagem
